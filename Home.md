@@ -1,7 +1,7 @@
 # Overview
 This Remember the Milk API Kit has been developed for use in Android projects, using Android core libraries. It can be used also in Java code, importing the missing libraries.
 
-Latest issue: 1.3.12 Version. See ChangeLog?
+Latest issue: 1.3.12 Version. See ChangeLog
 
 # Support
 If you have a question, a suggestion, an issue, if you are interested in contributing to the project or simply you want to tell that you are using this tool, please join the discussions in GoogleGroups? GoogleGroups
