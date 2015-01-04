@@ -1,14 +1,14 @@
 # Overview
 This Remember the Milk API Kit has been developed for use in Android projects, using Android core libraries. It can be used also in Java code, importing the missing libraries.
 
-Latest issue:** 1.3.12** Version
+Latest issue: **1.3.12** Version
 Previous version are not working and have been removed.
 
 # Support
 If you have a question, a suggestion, an issue, if you are interested in contributing to the project or simply you want to tell that you are using this tool, please join the discussions in  [Google Groups](https://groups.google.com/forum/#!forum/rtmapi-for-androidjava)
 
 # Getting Started
-You can refer to Javadoc, but here follows a brief how-to.
+You can refer to Javadoc included in _doc_ folder, but here follows a brief how-to.
 
 ## Import
 Import the JAR in your project. Then import the library with:
