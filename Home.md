@@ -18,7 +18,7 @@ How to use in Android
 Download package and simply import it in your android project.
 
 ## How to use in Java
-You need to import JSON and HTTP apache libraries. These are valid and working JAR libraries: Zipped JARs (that contains HTTP-lib1, HTTP-lib2, HTTP-lib3 and JSON-lib).
+You need to import JSON and HTTP apache libraries. The needed JAR libraries are contained in _lib_ folder.
 
 If you want the most updated libraries see official JSON and Apache websites.
 
