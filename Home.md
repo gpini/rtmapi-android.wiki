@@ -8,7 +8,7 @@ Previous version are not working and have been removed.
 If you have a question, a suggestion, an issue, if you are interested in contributing to the project or simply you want to tell that you are using this tool, please join the discussions in  [Google Groups](https://groups.google.com/forum/#!forum/rtmapi-for-androidjava)
 
 # Getting Started
-You can refer to Javadoc included in _doc_ folder, but here follows a brief how-to.
+You can refer to [Javadoc](http://bova82.github.io/rtmapi-javadoc/), but here follows a brief how-to.
 
 ## Import
 Import the JAR in your project. Then import the library with:
