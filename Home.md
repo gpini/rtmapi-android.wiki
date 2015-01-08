@@ -25,7 +25,7 @@ If you want the most updated libraries see official JSON and Apache websites.
 ## Authentication
     RtmApiAuthenticator authenticator = new RtmApiAuthenticator("myAppApiKey1234","myAppSharedSecret5678");
     String frob = authenticator.authGetFrob();
-    String validationUrl = authenticator.getDesktopUrl(Permission.DELETE,frob);
+    String validationUrl = authenticator.authGetDesktopUrl(Permission.DELETE,frob);
 
 use the url to give the permission to the application, then come back here
 
